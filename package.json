@@ -6,6 +6,7 @@
   "scripts": {
     "test": "playwright test",
     "test:api": "playwright test",
+    "test:report": "playwright show-report",
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
