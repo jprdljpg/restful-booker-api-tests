@@ -20,24 +20,34 @@ Uruchomienie samych testów API:
 npm run test:api
 ```
 
+Po zakończeniu testów raport HTML znajduje się w `playwright-report/`. Można go otworzyć poleceniem:
+
+```bash
+npm run test:report
+```
+
 Sprawdzenie typów TypeScript:
 
 ```bash
 npm run typecheck
 ```
 
-Domyślnie testy korzystają z `https://restful-booker.herokuapp.com`. Aby wskazać inny adres API, utwórz plik `.env` na podstawie `.env.example` i ustaw zmienną `API_URL`.
+Domyślnie testy korzystają z `https://restful-booker.herokuapp.com`. Aby wskazać inne ustawienia API, skopiuj `.env.api` jako `.env`.
 
 `.env`:
 
 ```dotenv
 API_URL=https://example.com
+API_USERNAME=admin
+API_PASSWORD=password123
+API_INVALID_USERNAME=invalid_user
+API_INVALID_PASSWORD=invalid_password
 ```
 
 Możesz też przekazać zmienną bezpośrednio w środowisku:
 
 ```bash
-API_URL=https://example.com npm test
+API_URL=https://example.com API_USERNAME=admin API_PASSWORD=password123 API_INVALID_USERNAME=invalid_user API_INVALID_PASSWORD=invalid_password npm test
 ```
 
 W PowerShell:
